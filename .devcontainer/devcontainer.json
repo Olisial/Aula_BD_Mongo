@@ -1,0 +1,23 @@
+{
+  "name": "Laboratório NoSQL - UNIFIO",
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "app",
+  "runServices": ["app"],
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-outside-of-docker:1": {
+      "version": "latest",
+      "enableNonRootDocker": "true",
+      "moby": "true"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "minddrop.cypher"
+      ]
+    }
+  },
+  "remoteUser": "vscode",
+  "postStartCommand": "echo 'Ambiente CLI pronto. Use os Profiles do Docker para subir os bancos.'"
+}
